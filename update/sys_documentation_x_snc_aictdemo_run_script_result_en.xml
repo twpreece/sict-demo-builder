@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>582b3eca598d4145a02193c00bcc9b24</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_documentation_x_snc_aictdemo_run_script_result_en</sys_update_name>
+    <element>script_result</element>
+    <help/>
+    <hint/>
+    <label>Finishing script result</label>
+    <language>en</language>
+    <name>x_snc_aictdemo_run</name>
+    <plural>Finishing script results</plural>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

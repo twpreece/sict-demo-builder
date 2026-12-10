@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>ed79f23eef7e4bb6a473e05f9d4e7b0a</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_ed79f23eef7e4bb6a473e05f9d4e7b0a</sys_update_name>
+    <grp>critical</grp>
+    <payload>[{"skip_sync":"false","operational_status":"5","discovery_source":"ServiceNow","first_discovered":"2026-07-04 14:15:56","asset_tag":"demoalectriallwfau153430","object_id":"e9cbfe4f3be12e5091930a34c3e45aba:demoalectriallwfau153430","created_by_qualys":"false","install_status":"1","name":"AIS14968845697528305336 - ServiceNow Categorize property cases","can_print":"false","last_discovered":"2026-10-03 11:35:27","sys_class_name":"cmdb_ci_function_ai","manufacturer":"679effbc53900110e562ddeeff7b124a","sys_id":"9437a27e0abd4714c081c21c819a1d4b","sys_class_path":"/!!/!)/#;","vendor":"679effbc53900110e562ddeeff7b124a","attestation_status":"Not Yet Reviewed","monitor":"false","cost_cc":"USD","attested":"false","unverified":"false","asset":"006833cbcf7a729018bbb97e5d851c94","fault_count":"0"}]</payload>
+    <tbl>cmdb_ci_function_ai</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

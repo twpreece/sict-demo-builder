@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>b6f34be7d7194c3bb3c9bd7e7efc2b29</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_b6f34be7d7194c3bb3c9bd7e7efc2b29</sys_update_name>
+    <grp>medium</grp>
+    <payload>[{"template":"5f613f495388031038125151c0f7b432","source":"servicenow","type":"Generative AI","sys_id":"ff8c0c832b278310b2a0f5dfc391bf4b","asset_name":"Contract analysis","state":"published","persona":"8132cea237a12210e519527c24924b5e","deploy_date":"2026-09-29","application_table":"sn_nowassist_skill_config","skill_type":"default","application_sys_id":"059cbf84fb5ae2103d19ff4655efdca1","asset":"0605d0662b598b50b2a0f5dfc391bf80","testing_status":"successful"}]</payload>
+    <tbl>sn_value_template_mapping</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

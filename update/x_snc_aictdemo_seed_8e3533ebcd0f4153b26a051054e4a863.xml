@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>8e3533ebcd0f4153b26a051054e4a863</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_8e3533ebcd0f4153b26a051054e4a863</sys_update_name>
+    <grp>low</grp>
+    <payload>[{"skip_sync":"false","operational_status":"1","discovery_source":"ServiceNow","first_discovered":"2026-07-04 14:19:40","asset_tag":"demoalectriallwfau153430","object_id":"3f60d2f33b28a214dada4fa693e45a6e:demoalectriallwfau153430","created_by_qualys":"false","install_status":"1","name":"AIS14842315501073543965 - ServiceNow Escalate Misconduct","can_print":"false","last_discovered":"2026-10-03 11:35:56","sys_class_name":"cmdb_ci_function_ai","sys_id":"8b08e63672fd4714e6a99ed7c26e8c13","sys_class_path":"/!!/!)/#;","vendor":"679effbc53900110e562ddeeff7b124a","attestation_status":"Not Yet Reviewed","monitor":"false","cost_cc":"USD","attested":"false","unverified":"false","asset":"0b08e6363bfd47144e1485ae53e45a07","fault_count":"0"}]</payload>
+    <tbl>cmdb_ci_function_ai</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

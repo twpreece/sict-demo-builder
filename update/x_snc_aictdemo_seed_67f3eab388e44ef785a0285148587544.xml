@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>67f3eab388e44ef785a0285148587544</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_67f3eab388e44ef785a0285148587544</sys_update_name>
+    <grp>medium</grp>
+    <payload>[{"made_sla":"true","upon_reject":"cancel","type":"2","task_effective_number":"AR0001917","number":"AR0001917","opened_by":"6816f79cc0a8016401c5a33be04be441","state":"2","knowledge":"false","impact":"3","active":"true","priority":"4","opened_at":"2026-10-02 16:30:37","current_task_phase":"1184a00cff4c2650799bffffffffff54","needs_attention":"false","sys_class_name":"sn_ai_governance_assessment_request","sys_id":"2a15e2ff2b23cb10b2a0f5dfc391bf55","urgency":"3","reassignment_count":"0","assigned_to":"6816f79cc0a8016401c5a33be04be441","approval":"requested","escalation":"0","upon_approval":"proceed","asset":"ce05d0662b598b50b2a0f5dfc391bff7"}]</payload>
+    <tbl>sn_ai_governance_assessment_request</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

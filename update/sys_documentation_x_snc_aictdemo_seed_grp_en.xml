@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>3904cfef81cb431fbb69623199966a82</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_documentation_x_snc_aictdemo_seed_grp_en</sys_update_name>
+    <element>grp</element>
+    <help/>
+    <hint/>
+    <label>Group</label>
+    <language>en</language>
+    <name>x_snc_aictdemo_seed</name>
+    <plural>Groups</plural>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

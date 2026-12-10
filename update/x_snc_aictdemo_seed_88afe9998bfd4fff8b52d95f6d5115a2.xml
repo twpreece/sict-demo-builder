@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>88afe9998bfd4fff8b52d95f6d5115a2</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_88afe9998bfd4fff8b52d95f6d5115a2</sys_update_name>
+    <grp>high</grp>
+    <payload>[{"manually_discovered":"false","last_run_status":"scheduled","cadence":"daily","sys_id":"55a1504f2ba3c310b2a0f5dfc391bf85","asset":"0f47ef76cf7eb65018bbb97e5d851ce0"}]</payload>
+    <tbl>sn_value_calculation_status</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

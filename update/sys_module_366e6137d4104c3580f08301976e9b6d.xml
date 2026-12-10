@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<record_update>
+  <sys_module action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>366e6137d4104c3580f08301976e9b6d</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <path>x_snc_aictdemo/sict-demo-builder/0.0.1/bom.json</path>
+    <external_source>false</external_source>
+    <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.14.0",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "sict-demo-builder",
+      "version": "0.0.1",
+      "bom-ref": "pkg:servicenow/sict-demo-builder@0.0.1?sys_scope_id=fea18e9e65604cfd9d75b2110a08f3ce",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/sict-demo-builder@0.0.1?sys_scope_id=fea18e9e65604cfd9d75b2110a08f3ce"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/sict-demo-builder@0.0.1?sys_scope_id=fea18e9e65604cfd9d75b2110a08f3ce"
+    }
+  ]
+}]]></content>
+  </sys_module>
+</record_update>

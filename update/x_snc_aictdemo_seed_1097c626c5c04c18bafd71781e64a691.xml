@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>1097c626c5c04c18bafd71781e64a691</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_1097c626c5c04c18bafd71781e64a691</sys_update_name>
+    <grp>medium</grp>
+    <payload>[{"risk_score":"5","deployed_at":"2026-10-03 11:21:20","evaluation_status":"2","publishable":"0","asset_status":"in_review","sys_class_name":"sn_ai_governance_asset_governance_details","duplicate_status":"none","sys_id":"ce05d0662b598b50b2a0f5dfc391bff7","asset_state":"deployed","lifecycle_phase":"1184a00cff4c2650799bffffffffff54","asset":"0605d0662b598b50b2a0f5dfc391bf80","inherent_risk_rating":"High (Score: 6.8)","governed":"true","risk_rollup_result":"986465032b6b4b10b2a0f5dfc391bf79","status":"5"}]</payload>
+    <tbl>sn_ai_governance_asset_governance_details</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

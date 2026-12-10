@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<record_update table="sys_number">
+  <sys_number action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>cab45777e18244788b401f72314ff269</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_number_cab45777e18244788b401f72314ff269</sys_update_name>
+    <category>x_snc_aictdemo_run</category>
+    <maximum_digits>7</maximum_digits>
+    <number>1000</number>
+    <prefix>DMR</prefix>
+    <sys_name>DMR</sys_name>
+  </sys_number>
+</record_update>

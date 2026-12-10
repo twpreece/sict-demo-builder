@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>f746ccaf73c64e0da675f1038d29e1f6</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_f746ccaf73c64e0da675f1038d29e1f6</sys_update_name>
+    <grp>medium</grp>
+    <payload>[{"model_override_risk":"false","resold_value":"0","skip_sync_to_ib":"false","model_category":"ba633924ffec2a10c0fbfffffffffff6","model":"6edd39fa3b3907144e1485ae53e45ad0","depreciated_amount":"0","pre_allocated":"false","owned_by":"07ed404b2b2b8310b2a0f5dfc391bf44","life_cycle_stage":"To Be Determined","managed_by":"7a0f78c53b0ba6107d3d50a985e45af0","sys_class_name":"alm_ai_system_digital_asset","servicenow_ref_id":"059cbf84fb5ae2103d19ff4655efdca1","data_classification":"15198c6377862110f76fd5f4be5a99ea","life_cycle_stage_status":"To Be Determined","resale_price":"0","vendor":"679effbc53900110e562ddeeff7b124a","ai_models":"4b359f823b5187104e1485ae53e45aff,26355f823b5187104e1485ae53e45a0e,ba355f823b5187104e1485ae53e45ac8,26355f823b5187104e1485ae53e45a03,71359b823b5187104e1485ae53e45a4f,8635db823b5187104e1485ae53e45a3a,1a35db823b5187104e1485ae53e45a92","excluded_from_ham":"false","ai_prompts":"560554662b598b50b2a0f5dfc391bf0d,82aad0e62bdd8b50b2a0f5dfc391bf64,a341e8622bd5cb50b2a0f5dfc391bfce,0a9160e62bd5cb50b2a0f5dfc391bf34,04e9e0262b110f50b2a0f5dfc391bf4c","salvage_value":"0","skip_sync":"false","residual":"0","cmn_monthly_lease_payment":"0","servicenow_ref_table":"sn_nowassist_skill_config","asset_tag":"AIS00996120796883533299","display_name":"ServiceNow UI Builder Now Assist","install_status":"31","monthly_lease_payment":"0","ot_entity":"false","cmn_asset_tco_benchmark_status":"not_reached","sys_id":"0605d0662b598b50b2a0f5dfc391bf80","department":"5d7f17f03710200044e0bfc8bcbe5d43","cost":"0","quantity":"1","cmn_asset_tco":"0"}]</payload>
+    <tbl>alm_ai_system_digital_asset</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

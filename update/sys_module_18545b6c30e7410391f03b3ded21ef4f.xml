@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<record_update table="sys_module">
+  <sys_module action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>18545b6c30e7410391f03b3ded21ef4f</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_module_18545b6c30e7410391f03b3ded21ef4f</sys_update_name>
+    <content><![CDATA[{
+  "name": "sict-demo-builder",
+  "version": "0.0.1",
+  "description": "",
+  "license": "UNLICENSED",
+  "imports": {
+    "#now:*": "./@types/servicenow/fluent/*/index.js"
+  },
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.14.0",
+    "@servicenow/glide": "27.0.5",
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@servicenow/react-components": "0.1.8"
+  }
+}]]></content>
+    <external_source>false</external_source>
+    <path>x_snc_aictdemo/sict-demo-builder/0.0.1/package.json</path>
+    <sys_name>x_snc_aictdemo/sict-demo-builder/0.0.1/package.json</sys_name>
+  </sys_module>
+</record_update>

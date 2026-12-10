@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<record_update table="sys_dictionary">
+  <sys_dictionary action="INSERT_OR_UPDATE" element="" table="x_snc_aictdemo_run" apply_defaults="true">
+    <sys_id>9a1b819bdbb346cdb4d5c36ccce34fab</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_dictionary_x_snc_aictdemo_run_null</sys_update_name>
+    <active>true</active>
+    <attributes/>
+    <audit>false</audit>
+    <create_roles/>
+    <delete_roles/>
+    <element/>
+    <internal_type>collection</internal_type>
+    <name>x_snc_aictdemo_run</name>
+    <read_only>false</read_only>
+    <read_roles/>
+    <sizeclass/>
+    <text_index>false</text_index>
+    <write_roles/>
+  </sys_dictionary>
+</record_update>

@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<database>
+  <element name="x_snc_aictdemo_ledger" type="collection" label="SICT Demo Ledger" is_extendable="false" text_index="false" read_only="false" audit="false" display="natural_key" access="public" caller_access="0" scriptable_table="false" attributes="" create_roles="" read_roles="" write_roles="" delete_roles="">
+    <element name="run" type="reference" active="true" array="false" audit="false" unique="false" label="Run" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" reference="x_snc_aictdemo_run" plural="Runs" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="domain" type="string" active="true" array="false" audit="false" unique="false" label="Domain" max_length="40" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Domains" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="table_name" type="string" active="true" array="false" audit="false" unique="false" label="Table" max_length="80" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Tables" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="record_id" type="string" active="true" array="false" audit="false" unique="false" label="Record sys_id" max_length="32" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Record sys_ids" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="natural_key" type="string" active="true" array="false" audit="false" unique="false" label="Natural key" max_length="200" mandatory="false" read_only="false" choice="0" display="true" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Natural keys" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <index name="natural_key_idx" unique="false">
+      <element name="natural_key"/>
+    </index>
+  </element>
+</database>

@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<database>
+  <element name="x_snc_aictdemo_seed" type="collection" label="SICT Demo Seed" is_extendable="false" text_index="false" read_only="false" audit="false" display="tbl" access="public" caller_access="0" scriptable_table="false" attributes="" create_roles="" read_roles="" write_roles="" delete_roles="">
+    <element name="grp" type="string" active="true" array="false" audit="false" unique="false" label="Group" max_length="40" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Groups" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="tbl" type="string" active="true" array="false" audit="false" unique="false" label="Table" max_length="100" mandatory="false" read_only="false" choice="0" display="true" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Tables" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="payload" type="string" active="true" array="false" audit="false" unique="false" label="Rows (JSON)" max_length="1000000" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Rows (JSON)" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <index name="grp_idx" unique="false">
+      <element name="grp"/>
+    </index>
+  </element>
+</database>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<record_update table="sys_documentation">
+  <sys_documentation action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>1cc1559614c44e73856d27834649df0b</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_documentation_x_snc_aictdemo_ledger__en</sys_update_name>
+    <element/>
+    <help/>
+    <hint/>
+    <label>SICT Demo Ledger</label>
+    <language>en</language>
+    <name>x_snc_aictdemo_ledger</name>
+    <plural>SICT Demo Ledgers</plural>
+    <url/>
+    <url_target/>
+  </sys_documentation>
+</record_update>

@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>84379fdb282c4ae49e30c39f4348e24a</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_84379fdb282c4ae49e30c39f4348e24a</sys_update_name>
+    <grp>high</grp>
+    <payload>[{"type":"Generic","energy_star":"false","life_cycle_stage":"Operational","status":"In Production","cmn_average_assets_tco":"0","sys_class_name":"cmdb_ai_system_component_product_model","manufacturer":"0e8b8e650a0a0b3b004f285ffbb1a4fc","life_cycle_stage_status":"In Use","certified":"false","bundle":"false","bundle_assets":"false","cmn_asset_tco_benchmark_threshold":"0","asset_tracking_strategy":"leave_to_category","cmn_asset_tco_benchmark_cost":"0","salvage_value":"0","published":"false","display_name":"Microsoft App Engine - Sales Order Discount Approval Flow 1.0","asset_tracking_unit":"51a74add0f233300fee7579ac4767e59","rack_units":"1","name":"App Engine - Sales Order Discount Approval Flow","unit_of_measure_system":"us imperial","description":"This workflow will take care of summarizing the given sales order request and then processing the approval flow","sys_id":"754fb24b61242a10f877f526aa2a4a97","cost":"0","cmdb_model_category":"5383f164ffec2a10c0fbffffffffff82","customer_visible":"false"}]</payload>
+    <tbl>cmdb_model</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

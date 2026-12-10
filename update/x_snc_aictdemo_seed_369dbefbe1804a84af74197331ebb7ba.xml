@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>369dbefbe1804a84af74197331ebb7ba</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_369dbefbe1804a84af74197331ebb7ba</sys_update_name>
+    <grp>security</grp>
+    <payload>[{"tool_name":"access_secret_version","sys_id":"15a2df76fb98d3142f05f2cf55efdc70","agent":"076bc4472b238310b2a0f5dfc391bfb7"}]</payload>
+    <tbl>sn_ai_sp_observed_accessor</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<record_update>
+  <sys_choice_set action="INSERT_OR_UPDATE" field="state" table="x_snc_aictdemo_run" version="3" apply_defaults="true">
+    <sys_choice_set action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>98c558d996ce4e028112b2209c88d2a3</sys_id>
+      <element>state</element>
+      <sys_update_name>sys_choice_x_snc_aictdemo_run_state</sys_update_name>
+      <name>x_snc_aictdemo_run</name>
+      <sys_class_name>sys_choice_set</sys_class_name>
+      <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+      <sys_package display_value="x_snc_aictdemo" source="fea18e9e65604cfd9d75b2110a08f3ce">fea18e9e65604cfd9d75b2110a08f3ce</sys_package>
+      <sys_name>state</sys_name>
+    </sys_choice_set>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>6116b01157c9403fabe7c51773f5bd5c</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>state</element>
+      <label>Queued</label>
+      <value>queued</value>
+      <sequence>1</sequence>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>1608ea2b21d64c62ad27fb8e6942206d</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>state</element>
+      <label>Running</label>
+      <value>running</value>
+      <sequence>2</sequence>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>8afc4c63aba34be28a683d7faaabfc6a</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>state</element>
+      <label>Done</label>
+      <value>done</value>
+      <sequence>3</sequence>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>d068b411ee0645668852b6162edcf674</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>state</element>
+      <label>Failed</label>
+      <value>failed</value>
+      <sequence>4</sequence>
+      <language>en</language>
+    </sys_choice>
+  </sys_choice_set>
+</record_update>

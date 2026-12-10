@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<record_update>
+  <sys_choice_set action="INSERT_OR_UPDATE" field="action" table="x_snc_aictdemo_run" version="3" apply_defaults="true">
+    <sys_choice_set action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>2371380e23784ba6a005ee5262e017f1</sys_id>
+      <element>action</element>
+      <sys_update_name>sys_choice_x_snc_aictdemo_run_action</sys_update_name>
+      <name>x_snc_aictdemo_run</name>
+      <sys_class_name>sys_choice_set</sys_class_name>
+      <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+      <sys_package display_value="x_snc_aictdemo" source="fea18e9e65604cfd9d75b2110a08f3ce">fea18e9e65604cfd9d75b2110a08f3ce</sys_package>
+      <sys_name>action</sys_name>
+    </sys_choice_set>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>1a9f6e7d6a2144baba0bd7f73b3aef09</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>action</element>
+      <label>Build</label>
+      <value>build</value>
+      <sequence>1</sequence>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>a705ece08b4546489de10ba07d66c30d</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>action</element>
+      <label>Verify</label>
+      <value>verify</value>
+      <sequence>2</sequence>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>aabc9404cd124e2b94f98d9b5cfc7fcf</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>action</element>
+      <label>Reset</label>
+      <value>reset</value>
+      <sequence>3</sequence>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE" apply_defaults="true">
+      <sys_id>611b4baa6d714c56bdb46395a984e38d</sys_id>
+      <name>x_snc_aictdemo_run</name>
+      <element>action</element>
+      <label>Reset preview</label>
+      <value>reset_preview</value>
+      <sequence>4</sequence>
+      <language>en</language>
+    </sys_choice>
+  </sys_choice_set>
+</record_update>

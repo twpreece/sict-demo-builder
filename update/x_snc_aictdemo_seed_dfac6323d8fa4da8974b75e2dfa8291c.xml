@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>dfac6323d8fa4da8974b75e2dfa8291c</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_dfac6323d8fa4da8974b75e2dfa8291c</sys_update_name>
+    <grp>medium</grp>
+    <payload>[{"interaction_type":"0","ai_asset":"ce05d0662b598b50b2a0f5dfc391bff7","sys_id":"0205d0662b598b50b2a0f5dfc391bffb","intended_outcome":"0","autonomy_level":"0","human_involvement_level":"0"}]</payload>
+    <tbl>sn_ai_governance_asset_use_purpose</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

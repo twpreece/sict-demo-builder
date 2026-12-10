@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>e746ec7f11b34ea7aa25706d4dbae77d</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_app_module_e746ec7f11b34ea7aa25706d4dbae77d</sys_update_name>
+    <active>true</active>
+    <application>ff6f7e0f60004166b5461f51fd094292</application>
+    <hint>Customer form, connectors, plan and build</hint>
+    <link_type>DIRECT</link_type>
+    <order>100</order>
+    <query>x_snc_aictdemo_builder.do</query>
+    <roles>[object Object],admin</roles>
+    <title>Open Demo Builder</title>
+  </sys_app_module>
+</record_update>

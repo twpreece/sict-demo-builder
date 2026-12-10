@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>282de9bd807c4d648c5711aa24387194</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_282de9bd807c4d648c5711aa24387194</sys_update_name>
+    <grp>low</grp>
+    <payload>[{"sys_id":"c83d3e052b674394b2a0f5dfc391bf57","is_value_calculation_enabled":"true","is_governed":"true","is_deployed":"true","governance":"4308e6363bfd47144e1485ae53e45a09"}]</payload>
+    <tbl>sn_value_asset_governance_status</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

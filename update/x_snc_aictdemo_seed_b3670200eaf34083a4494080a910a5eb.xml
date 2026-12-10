@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>b3670200eaf34083a4494080a910a5eb</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_b3670200eaf34083a4494080a910a5eb</sys_update_name>
+    <grp>low</grp>
+    <payload>[{"model_override_risk":"false","resold_value":"0","skip_sync_to_ib":"false","model_category":"ba633924ffec2a10c0fbfffffffffff6","model":"6d0ebe8761242a10f877f526aa2a4ac3","depreciated_amount":"0","pre_allocated":"false","owned_by":"049987cd3b0b2a107d3d50a985e45a79","life_cycle_stage":"To Be Determined","managed_by":"473cf325931721100143ad44246a4d08","sys_class_name":"alm_ai_system_digital_asset","servicenow_ref_id":"3f60d2f33b28a214dada4fa693e45a6e","data_classification":"02c3c06f77462110f76fd5f4be5a99d9","life_cycle_stage_status":"To Be Determined","resale_price":"0","vendor":"679effbc53900110e562ddeeff7b124a","ai_models":"ae351f823b5187104e1485ae53e45ab6","excluded_from_ham":"false","ai_prompts":"4f08e6363bfd47144e1485ae53e45a1b","salvage_value":"0","skip_sync":"false","residual":"0","cmn_monthly_lease_payment":"0","servicenow_ref_table":"sn_nowassist_skill_config","asset_tag":"AIS14842315501073543965","display_name":"ServiceNow Default Experience for ServiceNow Otto","install_status":"31","monthly_lease_payment":"0","ot_entity":"false","cmn_asset_tco_benchmark_status":"not_reached","sys_id":"0b08e6363bfd47144e1485ae53e45a07","department":"0eae7c4adbd28410ecb5fd131d961964","cost":"0","quantity":"1","cmn_asset_tco":"0"}]</payload>
+    <tbl>alm_ai_system_digital_asset</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

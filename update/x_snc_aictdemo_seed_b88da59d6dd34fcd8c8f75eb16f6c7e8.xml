@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>b88da59d6dd34fcd8c8f75eb16f6c7e8</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_b88da59d6dd34fcd8c8f75eb16f6c7e8</sys_update_name>
+    <grp>low</grp>
+    <payload>[{"sys_id":"ddf7e19cc57dfe514df7d8b9b0f1f628","execution_mode":"autopilot","ai_system":"0b08e6363bfd47144e1485ae53e45a07","ai_subcomponent_reference_table":"sn_ent_ai_tool","ai_subcomponent":"ce1a2e7a3b3187144e1485ae53e45a3b"},{"sys_id":"a771d0f15b172faeb221ea0db96ff2c9","execution_mode":"autopilot","ai_system":"0b08e6363bfd47144e1485ae53e45a07","ai_subcomponent_reference_table":"sn_ent_ai_tool","ai_subcomponent":"4a1a2e7a3b3187144e1485ae53e45a42"},{"sys_id":"4b155d00ac773ef0c165d857dc04c89a","execution_mode":"autopilot","ai_system":"0b08e6363bfd47144e1485ae53e45a07","ai_subcomponent_reference_table":"sn_ent_ai_tool","ai_subcomponent":"c21a2e7a3b3187144e1485ae53e45a89"},{"sys_id":"c924da42fe58fffb7f297c71b179488c","execution_mode":"autopilot","ai_system":"0b08e6363bfd47144e1485ae53e45a07","ai_subcomponent_reference_table":"sn_ent_ai_tool","ai_subcomponent":"421a2e7a3b3187144e1485ae53e45ad3"},{"sys_id":"2a83bbecae633e3094e6e739160df9a8","execution_mode":"autopilot","ai_system":"0b08e6363bfd47144e1485ae53e45a07","ai_subcomponent_reference_table":"sn_ent_ai_tool","ai_subcomponent":"cb1aae7a3b3187144e1485ae53e45af9"}]</payload>
+    <tbl>sn_ent_ai_system_subcomponent_m2m</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

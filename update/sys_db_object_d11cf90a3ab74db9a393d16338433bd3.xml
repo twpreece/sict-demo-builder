@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<record_update table="sys_db_object">
+  <sys_db_object action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>d11cf90a3ab74db9a393d16338433bd3</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>sys_db_object_d11cf90a3ab74db9a393d16338433bd3</sys_update_name>
+    <access>public</access>
+    <caller_access/>
+    <create_access_controls>false</create_access_controls>
+    <is_extendable>false</is_extendable>
+    <label>SICT Demo Seed</label>
+    <live_feed_enabled>false</live_feed_enabled>
+    <name>x_snc_aictdemo_seed</name>
+    <number_ref/>
+    <scriptable_table>false</scriptable_table>
+    <super_class/>
+    <user_role/>
+  </sys_db_object>
+</record_update>

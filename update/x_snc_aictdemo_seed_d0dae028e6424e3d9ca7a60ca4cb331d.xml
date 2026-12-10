@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>d0dae028e6424e3d9ca7a60ca4cb331d</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_d0dae028e6424e3d9ca7a60ca4cb331d</sys_update_name>
+    <grp>low</grp>
+    <payload>[{"sys_id":"f62569872bab4b10b2a0f5dfc391bf91","registered_providers":"52696c1f0b1f4258a3db8208e39121d8","asset":"8b08e63672fd4714e6a99ed7c26e8c13"}]</payload>
+    <tbl>sn_ai_observe_ai_trace_system</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

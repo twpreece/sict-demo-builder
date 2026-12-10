@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>2d454ec4c7834d1083c012e5f0fcc0d7</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_2d454ec4c7834d1083c012e5f0fcc0d7</sys_update_name>
+    <grp>critical</grp>
+    <payload>[{"type":"Generic","goods_receipt_required":"yes","energy_star":"false","life_cycle_stage":"Operational","apple_is_manufacturer":"no","enrol_in_apple":"no","status":"In Production","cmn_average_assets_tco":"0","sys_class_name":"cmdb_ai_system_component_product_model","manufacturer":"679effbc53900110e562ddeeff7b124a","life_cycle_stage_status":"In Use","certified":"false","bundle":"false","bundle_assets":"false","cmn_asset_tco_benchmark_threshold":"0","asset_tracking_strategy":"leave_to_category","cmn_asset_tco_benchmark_cost":"0","salvage_value":"0","published":"false","display_name":"ServiceNow Now Assist in Virtual Agent - Supplier","asset_tracking_unit":"51a74add0f233300fee7579ac4767e59","rack_units":"1","name":"Now Assist in Virtual Agent - Supplier","unit_of_measure_system":"us imperial","description":"This use case schedules a change","sys_id":"eeed802e2b518b50b2a0f5dfc391bf73","spend_categorization":"addressable","cost":"0","cmdb_model_category":"5383f164ffec2a10c0fbffffffffff82","product_type":"good","customer_visible":"false"}]</payload>
+    <tbl>cmdb_model</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

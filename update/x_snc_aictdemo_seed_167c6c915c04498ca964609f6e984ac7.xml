@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<record_update table="x_snc_aictdemo_seed">
+  <x_snc_aictdemo_seed action="INSERT_OR_UPDATE" apply_defaults="true">
+    <sys_id>167c6c915c04498ca964609f6e984ac7</sys_id>
+    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+    <sys_update_name>x_snc_aictdemo_seed_167c6c915c04498ca964609f6e984ac7</sys_update_name>
+    <grp>security</grp>
+    <payload>[{"ai_asset":"076bc4472b238310b2a0f5dfc391bfb7","sys_id":"b5a253b6fb98d3142f05f2cf55efdc4b","activity_type":"PRIVILEGED_INVOCATION","activity_date":"2026-11-06"}]</payload>
+    <tbl>sn_ai_sp_asset_activity</tbl>
+  </x_snc_aictdemo_seed>
+</record_update>

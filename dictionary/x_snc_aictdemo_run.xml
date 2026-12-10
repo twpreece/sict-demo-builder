@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<database>
+  <element name="x_snc_aictdemo_run" type="collection" label="SICT Demo Run" is_extendable="false" text_index="false" read_only="false" audit="false" display="number" access="public" caller_access="0" scriptable_table="false" attributes="" create_roles="" read_roles="" write_roles="" delete_roles="">
+    <element name="number" type="string" active="true" array="false" audit="false" unique="false" label="Number" max_length="40" mandatory="false" read_only="false" choice="0" display="true" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Numbers" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="profile" type="reference" active="true" array="false" audit="false" unique="false" label="Profile" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" reference="x_snc_aictdemo_profile" plural="Profiles" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="dry_run" type="boolean" active="true" array="false" audit="false" default_value="true" unique="false" label="Dry run" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Dry runs" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="action" type="string" active="true" array="false" audit="false" default_value="build" unique="false" label="Action" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Actions" create_roles="" read_roles="" write_roles="" delete_roles="">
+      <choice>
+        <element value="build" label="Build" sequence="1" language="en"/>
+        <element value="verify" label="Verify" sequence="2" language="en"/>
+        <element value="reset" label="Reset" sequence="3" language="en"/>
+        <element value="reset_preview" label="Reset preview" sequence="4" language="en"/>
+      </choice>
+    </element>
+    <element name="state" type="string" active="true" array="false" audit="false" default_value="queued" unique="false" label="State" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="States" create_roles="" read_roles="" write_roles="" delete_roles="">
+      <choice>
+        <element value="queued" label="Queued" sequence="1" language="en"/>
+        <element value="running" label="Running" sequence="2" language="en"/>
+        <element value="done" label="Done" sequence="3" language="en"/>
+        <element value="failed" label="Failed" sequence="4" language="en"/>
+      </choice>
+    </element>
+    <element name="phase" type="string" active="true" array="false" audit="false" unique="false" label="Current phase" max_length="60" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Current phases" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="progress" type="integer" active="true" array="false" audit="false" default_value="0" unique="false" label="Progress %" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Progress %s" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="summary" type="string" active="true" array="false" audit="false" unique="false" label="Summary (JSON)" max_length="16000" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Summary (JSON)" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="log" type="string" active="true" array="false" audit="false" unique="false" label="Log" max_length="16000" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Logs" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="script" type="string" active="true" array="false" audit="false" unique="false" label="Finishing script" max_length="1000000" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Finishing scripts" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+    <element name="script_result" type="string" active="true" array="false" audit="false" unique="false" label="Finishing script result" max_length="16000" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Finishing script results" create_roles="" read_roles="" write_roles="" delete_roles=""/>
+  </element>
+</database>
