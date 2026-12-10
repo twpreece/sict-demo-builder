@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install the SICT Demo Builder</title>
+<style>
+@font-face{font-family:'ServiceNow Sans';src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Light.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'ServiceNow Sans';src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'ServiceNow Sans';src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'ServiceNow Sans';src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'ServiceNow Sans Mono';src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSansMono-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+
+:root{--blue:#032D42;--wasabi:#63DF4E;--g50:#F9FAFB;--g100:#F3F4F6;--g200:#E5E7EB;--g500:#6B7280;--g700:#374151;--icon:#2A4F62;--font:'ServiceNow Sans',-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--mono:'ServiceNow Sans Mono',Consolas,Menlo,monospace}
+*{box-sizing:border-box}body{margin:0;font-family:var(--font);font-weight:300;color:var(--blue);background:var(--g50);line-height:1.45}
+.container{max-width:56rem;margin:0 auto;padding:0 2rem}
+header{background:var(--blue);color:#fff;padding:0 0 3rem}header .bar{display:flex;align-items:center;justify-content:space-between;padding:1.5rem 0}
+header img{height:28px}.pill{background:var(--wasabi);color:var(--blue);border-radius:9999px;padding:.25rem .9rem;font-size:.8rem;font-weight:500}
+.eyebrow{font-family:var(--mono);text-transform:uppercase;letter-spacing:.02em;font-size:.75rem;color:var(--wasabi)}
+h1{font-weight:700;font-size:2.6rem;line-height:1;margin:.6rem 0 1rem;letter-spacing:-.02em}header p{color:#9CA3AF;max-width:40rem;margin:0}
+h2{font-weight:700;font-size:1.5rem;letter-spacing:-.01em;margin:2.5rem 0 1rem}h3{font-weight:700;font-size:1.1rem;margin:0 0 .4rem}
+.card{background:#fff;border:2px solid var(--g200);border-radius:1rem;box-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -1px rgba(0,0,0,.06);padding:1.25rem 1.5rem;margin:0 0 1rem}
+.step{display:flex;gap:1rem}.num{flex:0 0 2.2rem;height:2.2rem;border-radius:50%;background:var(--icon);color:var(--wasabi);display:flex;align-items:center;justify-content:center;font-weight:700}
+.step p{margin:.2rem 0 .6rem}.cmd{display:flex;gap:.5rem;align-items:center;background:var(--blue);color:#fff;border-radius:.75rem;padding:.55rem .6rem .55rem .9rem;margin:.4rem 0;overflow:auto}
+.cmd code{font-family:var(--mono);font-size:.8rem;white-space:pre;flex:1}.cmd button{border:0;background:var(--wasabi);color:var(--blue);font:inherit;font-weight:500;border-radius:9999px;padding:.25rem .85rem;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{text-align:left;padding:.6rem .7rem;border-top:2px solid var(--g200);vertical-align:top}th{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;color:var(--g500);border-top:0}
+.note{border-left:4px solid var(--wasabi);background:#fff;padding:.8rem 1rem;border-radius:.5rem;margin:1rem 0}.warn{border-left-color:#FBBF24}
+ul{margin:.3rem 0 .3rem 1.2rem;padding:0}li{margin:.25rem 0}b,strong{font-weight:700}a{color:var(--blue)}
+footer{padding:2rem 0;text-align:center;font-size:.75rem;color:var(--g500)}
+@media(max-width:640px){h1{font-size:2rem}.container{padding:0 1rem}}
+</style></head><body>
+<header><div class="container"><div class="bar"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzIiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAxMzIgMjAiPjxwYXRoIGQ9Ik0zMi4wMjIsNi4zOTFhNS42MjYsNS42MjYsMCwwLDAtMy42MSwxLjNWNi41MjNIMjUuMTE5VjE5LjM1aDMuNDI1di04LjJhNC4wNzMsNC4wNzMsMCwwLDEsMy4xMDktMS41ODgsMy40OTQsMy40OTQsMCwwLDEsMS4zNzQuMjA2VjYuNDc5YTUuODUxLDUuODUxLDAsMCwwLTEuMDA1LS4wODgiIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGQ9Ik0yLjE2LDE1LjQzNmE1LjM2OSw1LjM2OSwwLDAsMCwzLjUsMS4yNjljLjkyMiwwLDEuNjMzLS40NSwxLjYzMy0xLjA4NCwwLTEuOTMxLTYuMTkxLTEuMjQzLTYuMTkxLTUuMzY5LDAtMi40NTksMi4zNzEtMy45OTMsNC45LTMuOTkzYTcuOSw3LjksMCwwLDEsNC4zMiwxLjNMOC43MiwxMC4wNGE0LjMsNC4zLDAsMCwwLTIuNDUtLjg3MmMtLjk0OCwwLTEuNzM5LjM3LTEuNzM5LDEuMDMxLDAsMS42NjYsNi4xOTIsMS4wMDUsNi4xOTIsNS40NDgsMCwyLjQ2LTIuNCwzLjk2Ny01LjA4NSwzLjk2N0E4LjgxNSw4LjgxNSwwLDAsMSwuNSwxNy45WiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBhdGggZD0iTTIzLjY1NywxMi44MTdjMC0zLjU3LTIuNS02LjU1OC02LjAzNC02LjU1OC0zLjc5NCwwLTYuMjE4LDMuMTItNi4yMTgsNi42OTFBNi40LDYuNCwwLDAsMCwxOC4xLDE5LjYxNGE2LjkxOSw2LjkxOSwwLDAsMCw1LjI0My0yLjNsLTEuOTUtMS45NTdhNC41MTUsNC41MTUsMCwwLDEtMy4yMTQsMS40ODFBMy4zNiwzLjM2LDAsMCwxLDE0LjcyNSwxMy44aDguODUzQTUuNzM1LDUuNzM1LDAsMCwwLDIzLjY1NywxMi44MTdabS04Ljc3NC0xLjUzM2EyLjc3NSwyLjc3NSwwLDAsMSwyLjc0LTIuMjQ4LDIuNTUyLDIuNTUyLDAsMCwxLDIuNTMsMi4yNDhaIiBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cG9seWdvbiBwb2ludHM9IjQxLjE5IDE0LjM1MSA0NC42OTQgNi41MjMgNDguMjUyIDYuNTIzIDQyLjM3NiAxOS4zNSA0MC4wMDUgMTkuMzUgMzQuMTI5IDYuNTIzIDM3LjY4NiA2LjUyMyA0MS4xOSAxNC4zNTEiIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGQ9Ik01MS4xMjguNUEyLjIsMi4yLDAsMSwxLDQ4Ljg4OCwyLjcsMi4yLDIuMiwwLDAsMSw1MS4xMjguNSIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHJlY3QgeD0iNDkuNDE1IiB5PSI2LjUyMyIgd2lkdGg9IjMuNDI1IiBoZWlnaHQ9IjEyLjgyNyIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik02NywxNi43MzFhNi43NjYsNi43NjYsMCwwLDEtNS44LDIuODgzLDYuNjgsNi42OCwwLDEsMSwuMDI2LTEzLjM1NSw2LjgwOCw2LjgwOCwwLDAsMSw1LjM3NSwyLjU2NWwtMi40MjQsMi4xNDJhMy43LDMuNywwLDAsMC0yLjk1MS0xLjUzNEEzLjQzMywzLjQzMywwLDAsMCw1Ny43OCwxMi45NWEzLjM4MywzLjM4MywwLDAsMCwzLjUzMSwzLjQ5LDMuNzQxLDMuNzQxLDAsMCwwLDMuMDU2LTEuNjkyWiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBhdGggZD0iTTc5LjQ0MiwxNy4zMTNhNi45MTgsNi45MTgsMCwwLDEtNS4yNDMsMi4zLDYuNCw2LjQsMCwwLDEtNi42OTItNi42NjRjMC0zLjU3MSwyLjQyNC02LjY5MSw2LjIxOC02LjY5MSwzLjUzLDAsNi4wMzMsMi45ODgsNi4wMzMsNi41NThhNS42MzUsNS42MzUsMCwwLDEtLjA3OS45NzlINzAuODI2YTMuMzYsMy4zNiwwLDAsMCwzLjQ1MiwzLjA0MSw0LjUyLDQuNTIsMCwwLDAsMy4yMTUtMS40ODFabS0zLjE4OC02LjAyOWEyLjU1MSwyLjU1MSwwLDAsMC0yLjUyOS0yLjI0OCwyLjc3NCwyLjc3NCwwLDAsMC0yLjc0LDIuMjQ4WiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBhdGggZD0iTTgxLjEyLDE5LjM1VjYuNTIzaDMuMjkzVjcuNTU0YTUuNjI1LDUuNjI1LDAsMCwxLDMuNjA5LTEuMjk1LDUuNzQ3LDUuNzQ3LDAsMCwxLDQuNDI3LDIuMDYzLDYuNDgyLDYuNDgyLDAsMCwxLDEuMzE3LDQuNVYxOS4zNUg5MC4zNDF2LTYuOGEzLjExLDMuMTEsMCwwLDAtLjc2NC0yLjQwNywyLjY5LDIuNjksMCwwLDAtMS45MjMtLjcxNCw0LjA3Niw0LjA3NiwwLDAsMC0zLjEwOSwxLjU4N1YxOS4zNVoiIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGQ9Ik0xMDIuNTg2LDYuMjU5QTcuNSw3LjUsMCwwLDAsOTcuNDE5LDE5LjIxYTEuNDgxLDEuNDgxLDAsMCwwLDEuOTI2LjEsNS4zNTUsNS4zNTUsMCwwLDEsNi4zOTQsMCwxLjQ4NSwxLjQ4NSwwLDAsMCwxLjkzNy0uMTEzLDcuNSw3LjUsMCwwLDAtNS4wOS0xMi45NE0xMDIuNTQyLDE3LjVhMy42MzcsMy42MzcsMCwwLDEtMy43MzQtMy43MzMsMy43MzQsMy43MzQsMCwxLDEsNy40NjgsMCwzLjYzNywzLjYzNywwLDAsMS0zLjczNCwzLjczMyIgZmlsbD0iIzYyZDg0ZSIgZmlsbC1ydWxlPSJldmVub2RkIi8+PHBvbHlnb24gcG9pbnRzPSIxMTYuNzg4IDE5LjM1IDExNC4yMzcgMTkuMzUgMTA5LjE1IDYuNTIzIDExMi41NyA2LjUyMyAxMTUuMzU5IDEzLjg1MyAxMTguMDk0IDYuNTIzIDEyMC45NTIgNi41MjMgMTIzLjY2MiAxMy44NTMgMTI2LjQ3NSA2LjUyMyAxMjkuODk2IDYuNTIzIDEyNC44MDkgMTkuMzUgMTIyLjI1OCAxOS4zNSAxMTkuNTIzIDEyLjA0NiAxMTYuNzg4IDE5LjM1IiBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNMTI5LjkzNSwxNy45aC0uMjg5di41NDNIMTI5LjRWMTYuOTU3aC42YS40NzYuNDc2LDAsMCwxLC40NzguNDc4LjQ2OS40NjksMCwwLDEtLjI5NS40MzJsLjMzOC41NzloLS4yNjhabS0uMjg5LS4yMTlIMTMwYS4yNDkuMjQ5LDAsMCwwLDAtLjVoLS4zNTFaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTEyOS45LDE2LjM0OGExLjM3OSwxLjM3OSwwLDEsMS0xLjM3OCwxLjM3OSwxLjM4MSwxLjM4MSwwLDAsMSwxLjM3OC0xLjM3OW0wLS4yMThhMS42LDEuNiwwLDEsMCwxLjYsMS42LDEuNiwxLjYsMCwwLDAtMS42LTEuNloiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4K" alt="ServiceNow"><span class="pill">Test build</span></div>
+<div class="eyebrow">From Richard Runfola</div><h1>Install the SICT Demo Builder</h1>
+<p>Fill in a short customer form, press Build, and the Super Intelligent Control Tower fills with customer-specific agents, lifecycle, risk, compliance, monitoring, security and value data. This page takes you from this folder to a first build.</p></div></header>
+<main class="container">
+
+<h2>Before you start</h2>
+<div class="card"><ul>
+<li><b>A demo instance you can change.</b> The app adds data and cannot bulk-delete it. Do not use production.</li>
+<li><b>Admin access</b> to that instance (you will sign in as an admin twice: once to install, once in the browser to build).</li>
+<li><b>The Super Intelligent Control Tower apps installed.</b> Nothing else. A blank instance is fine: the app carries its own sample data for every tab, so it does not need any agents to already exist.</li>
+<li><b>Node.js 20 or newer</b> on your computer (free from nodejs.org, choose the LTS download). Check with:<div class="cmd"><code>node --version</code><button onclick="cp(this)">Copy</button></div></li></ul></div>
+
+<h2>Install, 5 steps</h2>
+<div class="card step"><div class="num">1</div><div><h3>Unzip and open a terminal in the app folder</h3><p>Unzip the folder you were sent. Open <b>Terminal</b> (Mac) or <b>PowerShell</b> (Windows) and go into the <b>app-source</b> folder inside it. <b>All the commands below must be run from inside app-source</b> (the folder that contains package.json), not the folder above it. Tip: type <code>cd </code> then drag the folder onto the window.</p><div class="cmd"><code>cd path/to/SICT-Demo-Builder-by-Richard-Runfola/app-source</code><button onclick="cp(this)">Copy</button></div></div></div>
+<div class="card step"><div class="num">2</div><div><h3>Download the building blocks, then build the package</h3><p>Run these two commands one after the other. The first takes about a minute. The second must finish with <b>Build completed successfully</b> before you install.</p><div class="cmd"><code>npm install</code><button onclick="cp(this)">Copy</button></div><div class="cmd"><code>npx @servicenow/sdk build</code><button onclick="cp(this)">Copy</button></div></div></div></div>
+<div class="card step"><div class="num">3</div><div><h3>Sign the installer in to your instance</h3><p>Replace <b>YOURINSTANCE</b> with your instance name. It asks for an admin user name and password and stores them encrypted on your computer only.</p><div class="cmd"><code>npx @servicenow/sdk auth --add https://YOURINSTANCE.service-now.com --type basic --alias demo</code><button onclick="cp(this)">Copy</button></div></div></div>
+<div class="card step"><div class="num">4</div><div><h3>Install (only after the build finished)</h3><p>Wait for <b>Installation completed</b>. It also prints a <b>Rollback</b> link you can keep. Opening it undoes the install.</p><div class="cmd"><code>npx @servicenow/sdk install --auth demo</code><button onclick="cp(this)">Copy</button></div></div></div>
+<div class="card step"><div class="num">5</div><div><h3>Open the app</h3><p>Sign in to your instance as an admin and open this address (or search the left menu for <b>SICT Demo Builder</b>):</p><div class="cmd"><code>https://YOURINSTANCE.service-now.com/x_snc_aictdemo_builder.do</code><button onclick="cp(this)">Copy</button></div></div></div>
+
+<h2>Use it, no technical steps</h2>
+<div class="card"><table><tr><th>Page</th><th>What to do</th></tr>
+<tr><td><b>Customer and connectors</b></td><td>Enter the company name, a short name and email domain. Tick the connectors the customer uses (for example Microsoft and Databricks only). Pick the risk frameworks. Optionally paste employees, one per line: <code>Name, email, title, department, role</code>. Roles: ai_steward, risk_assessor, reviewer, asset_owner, security_analyst, executive. Press <b>Save</b>.</td></tr>
+<tr><td><b>Customize each feature</b></td><td>Choose a preset (Balanced, Mature governance, Risky estate, Early adopter) or change any setting. Press <b>Save and continue</b>.</td></tr>
+<tr><td><b>Build</b></td><td>Press <b>Build</b> and confirm. Keep the page open for 3 to 6 minutes. When it finishes you should see a green message: <b>Every tab is filled in</b>. <b>Preview only</b> shows what would be built without writing anything.</td></tr></table></div>
+<div class="note"><b>Stay signed in as an admin in the same browser tab.</b> The last stage, "Finishing Monitor and Security", runs as you. If the session times out, sign in again and press Build once more. It repairs rather than duplicates.</div>
+
+<h2>Starting a new customer</h2>
+<div class="card"><p>On the <b>Build</b> page press <b>Reset for a new customer</b>. It first tells you how many agents it would remove, then asks you to type <b>RESET</b>. It removes only what this app created: its agents with everything attached to them (lifecycle, risk, compliance, monitoring, security, usage), and the people it added. Your own agents and data are not touched, and the product's highlighted frameworks and policies are put back as they were. Then fill in the next customer and press Build.</p>
+<p>As with Build, you must be signed in as an admin: the product blocks other apps from deleting its Monitor, Security and governance data, so Reset opens delete access on just those tables for a few seconds and restores it.</p></div>
+
+<h2>What to check afterwards</h2>
+<div class="card"><p>Open the Super Intelligent Control Tower, go to <b>Inventory</b>, and open one of the new agents (named like <i>Company Vendor Function Agent</i>). Look at each tab:</p>
+<table><tr><th>Tab</th><th>You should see</th></tr>
+<tr><td>Header</td><td>Deployed or in review, a risk level, Managed, and an owner from the customer's people.</td></tr>
+<tr><td>Lifecycle</td><td>The onboarding playbook with tasks assigned to the customer's people.</td></tr>
+<tr><td>Risk and compliance</td><td>Regulatory risk class, aggregated risk rating, and <b>Compliance posture</b> showing the chosen frameworks with compliant and non-compliant controls.</td></tr>
+<tr><td>Monitor</td><td>The evaluated-sessions list for the agent (scores, tokens, times). The average quality/safety cards, latency and token cards are fed by ServiceNow's cloud telemetry service, not by this app; on instances where that service returns nothing they stay on "No data" for every agent, including the standard ones.</td></tr>
+<tr><td>Security</td><td>Security activity and findings.</td></tr>
+<tr><td>Value and engagement</td><td>Hours and money saved, net returns, total actions, <b>total AI cost</b>, usage by user and department. The app writes 90 days of daily history, a confirmed cost rate for each vendor, and then starts the product's own refresh jobs. The figures can take a few minutes after Build to appear.</td></tr></table></div>
+
+<h2>Questions for each tab</h2>
+<div class="card"><p>Open <b>Questions for each tab</b> in the left menu. About 70 optional questions are grouped by tab (Overview, Lifecycle, Risk and compliance, Monitor, Security runtime, post-runtime and design-time, AI Gateway, Value and Engagement). Answers are saved on the customer and sharpen the demo and the talk track. Blank answers use defaults.</p></div>
+
+<h2>Build report</h2>
+<div class="card"><p>After a Build, open <b>Build report</b> and press <b>Create the report</b>. It lists the assets the Build created (richest first, with links), the best agent to open for the value, risk and compliance, Monitor and security stories, the instance-wide data the Build added beyond the assets, and how much of the instance this build accounts for. Download it as one HTML file. It only reads.</p></div>
+
+<h2>Demo story (talk track)</h2>
+<div class="card"><p>After a Build, open <b>Demo story</b> in the left menu and press <b>Create the talk track</b>. It writes a talk track in the order you demo (expectations, home and AI search, inventory, one agent tab by tab, roll-up, close, hard questions) using this customer's real numbers, then press <b>Download talk track</b> to save it as one HTML file. It only reads data and never changes the instance.</p></div>
+
+<h2>Good to know</h2>
+<div class="card"><ul>
+<li><b>The standard ServiceNow agents always remain in Inventory.</b> The app adds the customer's agents next to them.</li>
+<li>The built-in sample data is loaded the first time the app is installed. To receive a newer version of that data, install the new package on a fresh instance rather than as an upgrade.</li>
+<li><b>Compliance score</b> fills in a few minutes after Build (the app links each control to its framework citation, then starts the product's compliance-score jobs). The <b>Risk heat map</b> needs a published AI-inventory <i>Risk Assessment Methodology</i> on the instance. That is product setup, so the app does not touch it; if the card says "No entities or RAM configured", an admin publishes the methodology under Risk.</li>
+<li>Instance-wide <b>Net AI returns</b> on Home is a cached card that the product refreshes on its own schedule. The app starts that refresh; it can take a few minutes, and it needs the product's "value and cost" setup, which the app creates for the vendors it uses.</li>
+<li>Only some of the "Customize each feature" settings change the data today: managed percentage, risk mix, lifecycle phase mix, usage level, sessions per agent, controls per agent and the compliance failure rate. The rest are saved for later.</li>
+<li>A record of everything it creates is kept in the table <code>x_snc_aictdemo_ledger</code>. <b>Reset for a new customer</b> uses that record to remove it.</li>
+<li>To block writing on an instance, an admin sets the system property <code>x_snc_aictdemo.block_writes</code> to <code>true</code>.</li>
+<li>This is a first test build. It has only been run on one instance so far, which is why your feedback matters.</li></ul></div>
+
+<h2>If something goes wrong</h2>
+<div class="card"><table><tr><th>You see</th><th>Do this</th></tr>
+<tr><td>Build stops at "Agents and governance" with a message</td><td>Read the red message. If it says the built-in seed data is missing, the install was interrupted: run the install step again.</td></tr>
+<tr><td>"A few things need attention"</td><td>Press <b>More details</b> and read the line for the stage that says attention. Press Build again, it repairs. Send a screenshot of the details.</td></tr>
+<tr><td>Build stops on "Finishing Monitor and Security"</td><td>Make sure you are signed in as an admin in this browser. If your instance blocks that step, tell Richard.</td></tr>
+<tr><td>Monitor is empty right after a build</td><td>Wait two minutes and refresh the agent.</td></tr>
+<tr><td>"Install failed" during step 4</td><td>Check the admin password, that the instance is awake, and that you used the <b>https://</b> address. Then run step 4 again.</td></tr>
+<tr><td>"Could not find a usable template" or "No governed AI agent" on an older install</td><td>That was an earlier version that copied from agents already on the instance. This package carries its own data instead. Rebuild and install this package (add <code>--reinstall</code> to the install command if the app is already installed).</td></tr>
+<tr><td>Want to remove the app</td><td>Open the <b>Rollback</b> link printed at install. Data the app created stays on the instance.</td></tr></table></div>
+
+<h2>What to send back</h2>
+<div class="card"><ul><li>A screenshot of the finished Build page with <b>More details</b> open.</li><li>A screenshot of each tab of one new agent.</li><li>Anything that looked empty or wrong, with the agent name.</li></ul></div>
+</main>
+<footer><div class="container">By Richard Runfola &nbsp;|&nbsp; &copy; 2026 ServiceNow, Inc. All rights reserved.</div></footer>
+<script>function cp(b){var t=b.previousElementSibling.innerText;navigator.clipboard&&navigator.clipboard.writeText(t);b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}</script>
+</body></html>

@@ -1,0 +1,56 @@
+@font-face { font-family:'ServiceNow Sans'; src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'ServiceNow Sans'; src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'ServiceNow Sans'; src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'ServiceNow Sans'; src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSans-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'ServiceNow Sans Mono'; src:url('https://www.servicenow.com/etc.clientlibs/ds/clientlibs/clientlib-arc-commons/resources/fonts/ServiceNowSansMono-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+:root { --blue:#032D42; --infinite-blue:#032D42; --wasabi:#63DF4E; --bg:#F4F2EE; --line:#E5E7EB; --icon-bg:#2A4F62; --shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -1px rgba(0,0,0,.06); }
+body { margin:0; background:var(--bg); color:var(--blue); font-family:"ServiceNow Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; font-weight:300; }
+.aict-shell { display:flex; min-height:100vh; }
+.aict-nav { width:260px; padding:20px 14px; background:#fff; border-right:1px solid var(--line); box-sizing:border-box; }
+.aict-logo { display:block; height:26px; width:130px; margin:0 8px 28px; background:var(--infinite-blue); -webkit-mask:var(--logo) no-repeat left center/contain; mask:var(--logo) no-repeat left center/contain; }
+.aict-nav-title { font-size:12px; margin:0 8px 8px; opacity:.8; text-transform:uppercase; }
+.aict-nav-item { display:block; width:100%; text-align:left; border:0; background:transparent; padding:11px 12px; border-radius:.75rem; font:inherit; font-weight:450; color:var(--infinite-blue); cursor:pointer; }
+.aict-nav-item:hover { background:#F3F4F6; }
+.aict-nav-item.active { background:#EFEFEA; font-weight:700; box-shadow:inset 3px 0 0 var(--infinite-blue); }
+.aict-nav-foot { margin:28px 8px 0; font-size:12px; line-height:1.4; color:#6B7280; }
+.aict-main { flex:1; padding:22px 32px 48px; max-width:1100px; }
+.aict-crumb { font-size:13px; margin-bottom:10px; } .aict-crumb span { margin:0 6px; opacity:.5; }
+.aict-h1 { font-weight:700; font-size:30px; line-height:1.1; letter-spacing:-0.02em; margin:0 0 6px; }
+.aict-lede { font-size:15px; margin:0 0 18px; max-width:720px; }
+.aict-card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px 22px; margin:0 0 16px; }
+.aict-card h2 { font-weight:700; font-size:18px; margin:0 0 10px; }
+.aict-note { font-size:13px; margin:0 0 10px; }
+.aict-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.aict-tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+.aict-tile { border:1px solid var(--line); border-radius:14px; padding:12px; display:flex; flex-direction:column; gap:6px; font-size:12px; }
+.aict-tile.on { border-color:var(--blue); background:#F7FAFB; }
+.aict-actions { display:flex; gap:10px; margin:14px 0; }
+.aict-row { display:flex; justify-content:space-between; align-items:center; }
+.aict-stats { display:flex; gap:28px; margin:12px 0; } .aict-stats b { font-size:26px; display:block; } .aict-stats span { font-size:12px; text-transform:capitalize; }
+.aict-table { width:100%; border-collapse:collapse; font-size:13px; } .aict-table td { padding:8px 6px; border-top:1px solid var(--line); vertical-align:top; } .aict-table td:first-child { width:180px; font-weight:700; }
+.aict-pill { display:inline-block; padding:2px 10px; border-radius:9999px; font-size:12px; border:1px solid var(--blue); }
+.aict-pill.ok { background:var(--blue); color:#fff; } .aict-pill.warn { background:#FFF4D6; } .aict-pill.bad { background:#FDE2E2; } .aict-pill.plan { background:#EAF3F7; } .aict-pill.idle { opacity:.6; }
+
+.aict-ta { height:190px; overflow:hidden; width:100%; } .aict-ta now-textarea { display:block; width:100%; height:100%; }
+
+.aict-presets { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:0 0 16px; }
+.aict-preset { text-align:left; border:1px solid var(--line); background:#fff; border-radius:14px; padding:12px 14px; font:inherit; color:var(--blue); cursor:pointer; display:flex; flex-direction:column; gap:4px; }
+.aict-preset:hover { border-color:var(--blue); } .aict-preset span { font-size:12px; }
+.aict-seg { display:inline-flex; gap:2px; padding:3px; background:#fff; border:1px solid var(--line); border-radius:12px; margin:0 0 14px; flex-wrap:wrap; }
+.aict-seg button { border:0; background:transparent; padding:8px 14px; border-radius:9px; font:inherit; color:var(--blue); cursor:pointer; }
+.aict-seg button.on { background:var(--blue); color:#fff; }
+.aict-help { font-size:12px; margin-top:4px; opacity:.85; }
+
+.aict-script { margin:16px 0; padding:16px; border:1px solid var(--line); border-radius:14px; background:#fff; }
+.aict-code { width:100%; height:140px; font:12px/1.4 ui-monospace,Menlo,monospace; border:1px solid var(--line); border-radius:10px; padding:8px; margin:8px 0; resize:vertical; box-sizing:border-box; }
+
+.aict-footer { margin-top:40px; padding:2rem 0 0; text-align:center; font-size:.75rem; color:#6B7280; font-weight:300; }
+.aict-main { max-width:1100px; width:100%; }
+.aict-pill.ok { background:var(--blue); color:#fff; }
+
+.aict-tile.on { border-color:var(--infinite-blue); }
+.aict-crumb { font-size:13px; }
+
+.aict-link { border:0; background:none; padding:6px 0; font:inherit; font-weight:500; color:var(--infinite-blue); text-decoration:underline; cursor:pointer; }
+
+.aict-rep td:first-child { width:auto; font-weight:400; } .aict-rep th { text-align:left; font-size:12px; padding:6px; }
