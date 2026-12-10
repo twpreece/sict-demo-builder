@@ -1,19 +1,15 @@
-<?xml version="1.0"?>
-<record_update table="sys_script_include">
-  <sys_script_include action="INSERT_OR_UPDATE" apply_defaults="true">
-    <sys_id>6345a17c661f45a2a0faaf4421561c6d</sys_id>
-    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
-    <sys_update_name>sys_script_include_6345a17c661f45a2a0faaf4421561c6d</sys_update_name>
-    <access>package_private</access>
-    <active>true</active>
-    <api_name>x_snc_aictdemo.AictFootprint</api_name>
-    <caller_access/>
-    <client_callable>false</client_callable>
-    <description>Footprint cloner: copies a donor agent's lifecycle, risk, value, monitor and security rows to new agents. Also pasted into the generated global script.</description>
-    <mobile_callable>false</mobile_callable>
-    <name>AictFootprint</name>
-    <sandbox_callable>false</sandbox_callable>
-    <script><![CDATA[// Footprint cloner. Everything an agent owns in SICT (lifecycle, risk, value, monitor and security rows) is copied from its donor agent
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_aictdemo.AictFootprint</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Footprint cloner: copies a donor agent's lifecycle, risk, value, monitor and security rows to new agents. Also pasted into the generated global script.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>AictFootprint</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[// Footprint cloner. Everything an agent owns in SICT (lifecycle, risk, value, monitor and security rows) is copied from its donor agent
 // with ids, owners and dates remapped. Self-contained on purpose: the engine runs it inside this app for tables other apps may write to,
 // and pastes this exact source into a global-scope script for the tables the product locks (sessions, traces, spans, security).
 var AictFootprint = Class.create();
@@ -242,6 +238,17 @@ AictFootprint.prototype = {
     type: 'AictFootprint'
 };
 ]]></script>
-    <sys_name>AictFootprint</sys_name>
-  </sys_script_include>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 23:45:59</sys_created_on>
+        <sys_id>6345a17c661f45a2a0faaf4421561c6d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AictFootprint</sys_name>
+        <sys_package display_value="SICT Demo Builder" source="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SICT Demo Builder">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+        <sys_update_name>sys_script_include_6345a17c661f45a2a0faaf4421561c6d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 23:45:59</sys_updated_on>
+    </sys_script_include>
 </record_update>

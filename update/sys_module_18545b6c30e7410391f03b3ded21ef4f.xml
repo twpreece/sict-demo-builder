@@ -1,10 +1,6 @@
-<?xml version="1.0"?>
-<record_update table="sys_module">
-  <sys_module action="INSERT_OR_UPDATE" apply_defaults="true">
-    <sys_id>18545b6c30e7410391f03b3ded21ef4f</sys_id>
-    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
-    <sys_update_name>sys_module_18545b6c30e7410391f03b3ded21ef4f</sys_update_name>
-    <content><![CDATA[{
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
   "name": "sict-demo-builder",
   "version": "0.0.1",
   "description": "",
@@ -30,8 +26,19 @@
     "@servicenow/react-components": "0.1.8"
   }
 }]]></content>
-    <external_source>false</external_source>
-    <path>x_snc_aictdemo/sict-demo-builder/0.0.1/package.json</path>
-    <sys_name>x_snc_aictdemo/sict-demo-builder/0.0.1/package.json</sys_name>
-  </sys_module>
+        <external_source>false</external_source>
+        <path>x_snc_aictdemo/sict-demo-builder/0.0.1/package.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 23:45:55</sys_created_on>
+        <sys_id>18545b6c30e7410391f03b3ded21ef4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_aictdemo/sict-demo-builder/0.0.1/package.json</sys_name>
+        <sys_package display_value="SICT Demo Builder" source="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SICT Demo Builder">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+        <sys_update_name>sys_module_18545b6c30e7410391f03b3ded21ef4f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 23:45:55</sys_updated_on>
+    </sys_module>
 </record_update>

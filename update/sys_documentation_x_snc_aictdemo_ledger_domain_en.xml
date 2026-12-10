@@ -1,17 +1,27 @@
-<?xml version="1.0"?>
-<record_update table="sys_documentation">
-  <sys_documentation action="INSERT_OR_UPDATE" apply_defaults="true">
-    <sys_id>e6b01e2ab7fe4f3c8c20275a783a9c86</sys_id>
-    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
-    <sys_update_name>sys_documentation_x_snc_aictdemo_ledger_domain_en</sys_update_name>
-    <element>domain</element>
-    <help/>
-    <hint/>
-    <label>Domain</label>
-    <language>en</language>
-    <name>x_snc_aictdemo_ledger</name>
-    <plural>Domains</plural>
-    <url/>
-    <url_target/>
-  </sys_documentation>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="domain" label="Domain" language="en" table="x_snc_aictdemo_ledger">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>domain</element>
+            <help/>
+            <hint/>
+            <label>Domain</label>
+            <language>en</language>
+            <name>x_snc_aictdemo_ledger</name>
+            <plural>Domains</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 23:45:39</sys_created_on>
+            <sys_id>735e13823b8113504919cffe23e45a64</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Domain</sys_name>
+            <sys_package display_value="SICT Demo Builder" source="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SICT Demo Builder">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_aictdemo_ledger_domain_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 23:45:39</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
 </record_update>

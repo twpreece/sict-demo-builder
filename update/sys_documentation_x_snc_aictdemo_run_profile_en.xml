@@ -1,17 +1,27 @@
-<?xml version="1.0"?>
-<record_update table="sys_documentation">
-  <sys_documentation action="INSERT_OR_UPDATE" apply_defaults="true">
-    <sys_id>39d7203ef29c479d8fc236d1dfdc64d1</sys_id>
-    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
-    <sys_update_name>sys_documentation_x_snc_aictdemo_run_profile_en</sys_update_name>
-    <element>profile</element>
-    <help/>
-    <hint/>
-    <label>Profile</label>
-    <language>en</language>
-    <name>x_snc_aictdemo_run</name>
-    <plural>Profiles</plural>
-    <url/>
-    <url_target/>
-  </sys_documentation>
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="profile" label="Profile" language="en" table="x_snc_aictdemo_run">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>profile</element>
+            <help/>
+            <hint/>
+            <label>Profile</label>
+            <language>en</language>
+            <name>x_snc_aictdemo_run</name>
+            <plural>Profiles</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 23:45:36</sys_created_on>
+            <sys_id>c35edf423b8113504919cffe23e45a96</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Profile</sys_name>
+            <sys_package display_value="SICT Demo Builder" source="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SICT Demo Builder">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_aictdemo_run_profile_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 23:45:36</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
 </record_update>

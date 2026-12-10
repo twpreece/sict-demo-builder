@@ -1,16 +1,47 @@
-<?xml version="1.0"?>
-<record_update table="sys_app_module">
-  <sys_app_module action="INSERT_OR_UPDATE" apply_defaults="true">
-    <sys_id>e746ec7f11b34ea7aa25706d4dbae77d</sys_id>
-    <sys_scope display_value="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
-    <sys_update_name>sys_app_module_e746ec7f11b34ea7aa25706d4dbae77d</sys_update_name>
-    <active>true</active>
-    <application>ff6f7e0f60004166b5461f51fd094292</application>
-    <hint>Customer form, connectors, plan and build</hint>
-    <link_type>DIRECT</link_type>
-    <order>100</order>
-    <query>x_snc_aictdemo_builder.do</query>
-    <roles>[object Object],admin</roles>
-    <title>Open Demo Builder</title>
-  </sys_app_module>
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="SICT Demo Builder">ff6f7e0f60004166b5461f51fd094292</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint>Customer form, connectors, plan and build</hint>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>DIRECT</link_type>
+        <map_page/>
+        <mobile_title/>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name/>
+        <order>100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query>x_snc_aictdemo_builder.do</query>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>[object Object],admin</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 23:45:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e746ec7f11b34ea7aa25706d4dbae77d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Open Demo Builder</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SICT Demo Builder" source="x_snc_aictdemo">fea18e9e65604cfd9d75b2110a08f3ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SICT Demo Builder">fea18e9e65604cfd9d75b2110a08f3ce</sys_scope>
+        <sys_update_name>sys_app_module_e746ec7f11b34ea7aa25706d4dbae77d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 23:45:55</sys_updated_on>
+        <timeline_page/>
+        <title>Open Demo Builder</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
 </record_update>

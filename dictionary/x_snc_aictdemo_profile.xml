@@ -1,8 +1,7 @@
-<?xml version="1.0"?>
-<database>
-  <element name="x_snc_aictdemo_profile" type="collection" label="SICT Demo Profile" is_extendable="false" text_index="false" read_only="false" audit="false" display="name" access="public" caller_access="0" scriptable_table="false" attributes="" create_roles="" read_roles="" write_roles="" delete_roles="">
-    <element name="name" type="string" active="true" array="false" audit="false" unique="false" label="Name" max_length="120" mandatory="true" read_only="false" choice="0" display="true" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Names" create_roles="" read_roles="" write_roles="" delete_roles=""/>
-    <element name="company" type="string" active="true" array="false" audit="false" unique="false" label="Company" max_length="120" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Companies" create_roles="" read_roles="" write_roles="" delete_roles=""/>
-    <element name="config" type="string" active="true" array="false" audit="false" unique="false" label="Config (JSON)" max_length="16000" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" plural="Config (JSON)" create_roles="" read_roles="" write_roles="" delete_roles=""/>
-  </element>
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ba5e9f423b8113504919cffe23e45ae8" label="SICT Demo Profile" max_length="40" name="x_snc_aictdemo_profile" type="collection">
+        <element display="true" label="Name" mandatory="true" max_length="120" name="name" type="string"/>
+        <element label="Company" max_length="120" name="company" type="string"/>
+        <element label="Config (JSON)" max_length="16000" name="config" type="string"/>
+    </element>
 </database>
